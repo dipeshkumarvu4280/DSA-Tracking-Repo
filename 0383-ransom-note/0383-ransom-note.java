@@ -5,7 +5,6 @@ class Solution {
             char ch = magazine.charAt(i);
             hash[ch - 'a']++;
         }
-
         for (int i = 0; i < ransomNote.length(); i++) {
             char ch = ransomNote.charAt(i);
             if (hash[ch - 'a'] > 0) {//if char is available
